@@ -193,4 +193,4 @@ The same question parser also powers:
 - **Question banks → Excel, CSV, Google Sheets**
 - **Google Form → Word, PDF, Excel, CSV, Google Sheets**
 
-> One parser, many directions: <https://examparser.com>
+> One parser, many directions: <https://examparser.com> or <https://quizparse.com/>
